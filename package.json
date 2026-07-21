@@ -1,0 +1,17 @@
+{
+  "name": "playwright-api-project",
+  "version": "1.0.0",
+  "description": "Playwright API test project for Restful Booker",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "report": "playwright show-report"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.0"
+  }
+}
